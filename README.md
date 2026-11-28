@@ -1,5 +1,7 @@
 # BACnet MQTT Gateway
 
+[![cortisol: low](.github/low-cortisol.svg)](CONTRIBUTING.md#using-ai-tools)
+
 Bridge BACnet/IP building-automation devices into MQTT and Home Assistant.
 
 This repository holds the **application source and the container build**. It is
