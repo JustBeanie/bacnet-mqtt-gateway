@@ -21,8 +21,9 @@ RUN apk add --no-cache \
         g++ \
         linux-headers \
         make \
+        nodejs-dev \
         python3 \
-    && npm ci --omit=dev --no-audit --no-fund \
+    && npm_config_nodedir=/usr npm ci --omit=dev --no-audit --no-fund \
     && node -e "require('sqlite3'); require('bacstack'); require('mqtt'); require('express')" \
     && npm cache clean --force \
     && apk del .build-dependencies
