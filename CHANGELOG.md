@@ -1,5 +1,14 @@
 # Changelog
 
+## 2.0.5
+
+- Fix security advisories in `cron-parser`, `semver`, `cross-spawn`, `tar`,
+  `glob`, `minimatch`, and `ws`.
+- Run `node-schedule` on `cron-parser` 5 through a local patch, with tests that
+  use the real library. Polling schedules that contain only spaces are now
+  rejected.
+- Update axios, mqtt, vue, and other dependencies.
+
 ## 2.0.4
 
 - Rate-limit requests for bundled console assets with a separate budget for
